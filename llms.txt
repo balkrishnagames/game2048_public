@@ -1,0 +1,24 @@
+# 2048: Slide & Merge
+
+> Slide the tiles so matching numbers collide and merge into double. Reach 2048, then push on to 4096, 8192 and beyond.
+
+Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.game2048
+
+## Features
+- Four grid sizes: 3x3 for a speed run, 4x4 classic, 5x5 extended and the 6x6 master grid.
+- Take a move back: Undo a move and try a better one, without a penalty.
+- Saved as you play: Your board, score and high score are kept for every grid size.
+- Feel every merge: A haptic buzz and a chime on every merge, played full screen, edge to edge.
+
+## Questions
+- Is 2048 free? Yes. 2048: Slide & Merge is free to play, and it shows ads.
+- How do I play 2048? Swipe to slide every tile. Two tiles with the same number merge into one with double the value. Reach the 2048 tile, or keep going to 4096 and beyond.
+- Which grid sizes are there? Four: a 3x3 speed run, the classic 4x4, an extended 5x5 and the 6x6 master grid.
+- Is my game saved? Yes. Your board, score and high score are saved on your phone for every grid size.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/game2048_public/privacy-policy.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
