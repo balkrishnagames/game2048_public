@@ -1,4 +1,4 @@
-# 2048: Slide & Merge
+# 2048: Merge Number Puzzle
 
 > A merge number puzzle: swipe to join matching tiles, reach 2048, then push on to 4096 and beyond. With a new Daily Challenge every day and tile numbers in your language.
 
@@ -15,7 +15,7 @@ Made by Balkrishna Enterprise (Balkrishna Games). Google Play: https://play.goog
 - What is a good 2048 strategy? Keep your biggest tile in one corner, fill the row next to it from large to small, and avoid swiping away from that corner unless you have to.
 - Can I play 2048 offline? Yes. The puzzle works without internet. Only the ads need a connection.
 - Which languages can the tile numbers use? Hindi/Marathi, Gujarati, Bengali/Assamese, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, Arabic, Urdu/Persian, Chinese/Japanese, Thai, Burmese, Roman numerals and English. Menus are in English.
-- Is 2048 free? Yes. 2048: Slide & Merge is free to play, and it shows ads.
+- Is 2048 free? Yes. 2048: Merge Number Puzzle is free to play, and it shows ads.
 
 ## Pages
 - [Privacy policy](https://balkrishnagames.github.io/game2048_public/privacy-policy.html)
